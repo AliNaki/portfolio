@@ -1,0 +1,91 @@
+.skills-section {
+    padding: var(--section-padding);
+    background-color: #050505;
+    /* Slightly lighter black */
+}
+
+.skills-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.toggle-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--text-secondary);
+    font-weight: 700;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s;
+}
+
+.toggle-btn.active,
+.toggle-btn:hover {
+    color: white;
+    border-bottom-color: var(--accent-glow);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 2rem;
+    text-align: center;
+}
+
+.skill-card {
+    background-color: #111;
+    padding: 2rem;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(0, 163, 255, 0.2);
+    border-color: var(--accent-glow);
+}
+
+.skill-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.skill-name {
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.education-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.edu-card {
+    background-color: #111;
+    padding: 2rem;
+    border-left: 3px solid var(--accent-glow);
+}
+
+.edu-year {
+    color: var(--accent-glow);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.edu-degree {
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+    color: white;
+}
+
+.edu-school {
+    color: var(--text-secondary);
+}
